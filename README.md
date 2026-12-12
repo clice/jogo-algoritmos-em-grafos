@@ -1,41 +1,50 @@
-# Projeto de Implementação - Algoritmos em Grafos
+# A Ilha do Tesouro Perdido — Algoritmos em Grafos
 
-**Equipe:** 
- - Clice Bezerra Brito Romão
- - José Lucas Ângelo dos Santos
- - Nájla Maria Cavalcante dos Reis
+Projeto de implementação da disciplina de Algoritmos em Grafos, desenvolvido durante a graduação em Ciência da Computação.
 
-## 1. Informações Iniciais
+## Equipe
 
-Com o Python já instalado assim como o pip é necessário instalar algumas bibliotecas para visualizar os grafos. Essas bibliotecas são o Python Matplotlib, utilizada para criação de gráficos 2d e 3d, e o Python Networkx, utilizada para criação, manipulação e análise de redes, mas entre outras coisas para criação, visualização, análise e manipulação de grafos. Por isso essas duas bibliotecas são utilizada no projeto, principalmente para ajudarem na visualização dos grafos que serão gerados durante a execução do mesmo.
+- Clice Bezerra Brito Romão
+- José Lucas Ângelo dos Santos
+- Nájla Maria Cavalcante dos Reis
 
-**OBS:** Foi utilizada a versão 3 do Python para o desenvolvimento desse projeto.
+## Objetivo
 
-## 2. Instruções para Execução do Projeto
+Aplicar algoritmos em grafos por meio de um jogo em Python. O jogador explora uma ilha com regiões, criaturas, itens e perigos, procurando recuperar o tesouro e retornar à praia antes de esgotar seus movimentos. O mapa é visualizado durante a execução.
 
-É possível utilizar uma das seguintes opções para executar o projeto.
+## Tecnologias
 
-### 2.1. PyCharm Community
+- Python 3.
+- NetworkX: criação e manipulação de grafos.
+- Matplotlib: visualização.
+- Colorama: formatação da saída no terminal.
 
-O PyCharm Community é uma IDE gratuita utilizada para desenvolvimento usando Python. É possível utilizar e instalar as bibliotecas necessárias para execução do projeto dentro da IDE. Com a IDE instalada, dentro da pasta do projeto, o seguinte comando deve ser executado:
+## Organização
 
-#### 2.1.1. Configurar Virtual Environment
+- `main.py`: ponto de entrada do jogo.
+- `helpers/`: funções auxiliares de geração, opções e sorteios.
+- `objetos/`: classes que representam os elementos do jogo.
+- `arquivos/`: enunciado original do projeto.
 
-Na barra superior vá em `File > Settings`, busque por `Project: ProjetoAG > Python Interpreter`. Então selecione `Add Interpreter > Add Local Interpreter`, e então opte por `Virtualenv Environment`, por fim clique em `OK`. Agora é possível instalar as bibliotecas localmente no projeto.
+## Execução
 
-#### 2.1.2. Instalar as Bibliotecas Necessárias 
-```bash 
-pip3 install networkx matplotlib colorama
+Com Python 3 e pip instalados, a partir da raiz do repositório:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install networkx matplotlib colorama
+python main.py
 ```
-### 2.2. VS Code
 
-No VS Code é necessário instalar a extensão Python Extension Pack para executar o Python Matplotlib. Essa extensão é encontrada na aba de extensão do editor. Após essa instalação o seguinte comando deve ser executado:
+Os comandos acima são destinados ao Linux/WSL. No PyCharm Community, é possível criar um ambiente virtual em `File > Settings > Project > Python Interpreter` e instalar as mesmas bibliotecas. No VS Code, selecione o interpretador do ambiente virtual com a extensão Python.
 
-#### 2.2.1. Instalar as Bibliotecas Necessárias 
-```bash 
-pip3 install networkx matplotlib colorama
-```
+O jogo utiliza visualização gráfica; o ambiente precisa suportar a abertura das janelas do Matplotlib. As versões originais das dependências não estão fixadas nesta documentação e a execução não foi revalidada em ambiente atual.
 
-## 3. Vídeo Explicativo
+## Vídeo explicativo
 
-É possível acessar o vídeo explicativo do projeto através do link: [Projeto de Algoritmos em Grafos: Jogo A Ilha do Tesouro Perdido (The Game)](https://drive.google.com/file/d/1cyOt5iZdzsswfrmOyjR43DGxIQVatVcG/view?usp=sharing)
+[Projeto de Algoritmos em Grafos: Jogo A Ilha do Tesouro Perdido (The Game)](https://drive.google.com/file/d/1cyOt5iZdzsswfrmOyjR43DGxIQVatVcG/view?usp=sharing)
+
+## Status
+
+Trabalho acadêmico arquivado, mantido para preservação do histórico de formação.
